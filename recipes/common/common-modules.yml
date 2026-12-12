@@ -24,17 +24,17 @@ modules:
         packages:
           - code
 
-    - type: dnf
-      repos:
-        files:
-          - docker-ce.repo
-      install:
-        packages:
-          - docker-ce
-          - docker-ce-cli
-          - docker-compose-plugin
-          - containerd.io
-          - docker-buildx-plugin
+    #- type: dnf
+    #  repos:
+    #    files:
+    #      - docker-ce.repo
+    #  install:
+    #    packages:
+    #      - docker-ce
+    #      - docker-ce-cli
+    #      - docker-compose-plugin
+    #      - containerd.io
+    #      - docker-buildx-plugin
 
 
     - type: dnf
