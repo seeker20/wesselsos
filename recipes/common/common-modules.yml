@@ -95,6 +95,7 @@ modules:
           - steam-devices
           - ksshaskpass
           - zsh
+          - freeipa-client
           #- code
           - podman-compose
           - remmina
